@@ -23,11 +23,10 @@ FADE_OUT_TIME = 0.35
 # All sounds below are the current ones from Deadlock's own game files.
 
 # The attack you have to parry: ([sound files - one is picked at random], weight).
-# With these weights: heavy melee 50%, Puddle Punch 25%, Baba stomp 25%.
+# With these weights: heavy melee 75%, Puddle Punch 25%.
 ALERTS = [
-    (["heavy_melee_charge.mp3"], 2),                                    # heavy melee wind-up
-    (["puddle_punch.mp3"], 1),                                          # Viscous Puddle Punch
-    (["baba_stomp_01.mp3", "baba_stomp_02.mp3", "baba_stomp_03.mp3"], 1),  # Baba bench ground pound
+    (["heavy_melee_charge.mp3"], 3),   # heavy melee wind-up
+    (["puddle_punch.mp3"], 1),         # Viscous Puddle Punch
 ]
 
 SUCCESS_SOUND = "parry_success.mp3"   # plays the instant you parry

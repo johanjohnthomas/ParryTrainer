@@ -11,9 +11,8 @@ The attack you hear is picked at random:
 
 | Attack | Chance |
 |---|---|
-| Heavy melee wind-up | 50% |
+| Heavy melee wind-up | 75% |
 | Viscous – Puddle Punch | 25% |
-| Baba – bench ground pound (stomp) | 25% |
 
 Right-click the tray icon to change the parry key or the interval, fire a test alert, or quit.
 
@@ -37,8 +36,7 @@ sounds to the ones currently in the game. The full list of changes is below.
   so it no longer types into whatever window has focus. It types normally the rest of the time.
 - **Current sounds:** all game sounds come straight from Deadlock's own sound files, matched to the events
   the game uses (`Player.Melee.Hold.Shared`, `Player.Melee.Parry.Success.Shared`,
-  `Damage.Receive.Melee`, `Viscous.Telepunch.Portal`, `Baba.Bench.Ground.Pound.Impact`).
-- **Baba's stomp** added as a new attack.
+  `Damage.Receive.Melee`, `Viscous.Telepunch.Portal`).
 - **No suggestive images:** all of the original popup images were removed. Misses now show Traumatized
   Mr. Incredible, and parries show Shiv saying "VICTORY!".
 - **Images keep their shape:** they are scaled to fit the screen instead of being stretched.
