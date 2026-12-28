@@ -17,7 +17,17 @@ The attack you hear is picked at random:
 
 Right-click the tray icon to change the parry key or the interval, fire a test alert, or quit.
 
-Based on [apxsta/ParryTrainer](https://github.com/apxsta/ParryTrainer).
+## About this version
+
+This is a modified version of **[apxsta/ParryTrainer](https://github.com/apxsta/ParryTrainer)** by
+[apxsta](https://github.com/apxsta). The idea, the tray app and the original code are theirs,
+and all credit for the concept goes to them.
+
+We made this variant mainly because the original's reward and "secret" images include
+suggestive pictures, which we didn't want popping up full-screen at random (on stream, at work
+or with other people around). All of those images were removed and replaced. While we were at it,
+we also fixed a crash, stopped the parry key from typing into other windows, and updated the
+sounds to the ones currently in the game. The full list of changes is below.
 
 ## Changes from the original
 
@@ -29,7 +39,8 @@ Based on [apxsta/ParryTrainer](https://github.com/apxsta/ParryTrainer).
   the game uses (`Player.Melee.Hold.Shared`, `Player.Melee.Parry.Success.Shared`,
   `Damage.Receive.Melee`, `Viscous.Telepunch.Portal`, `Baba.Bench.Ground.Pound.Impact`).
 - **Baba's stomp** added as a new attack.
-- **New images:** Traumatized Mr. Incredible when you miss, and Shiv "VICTORY!" when you parry. The original suggestive images were removed.
+- **No suggestive images:** all of the original popup images were removed. Misses now show Traumatized
+  Mr. Incredible, and parries show Shiv saying "VICTORY!".
 - **Images keep their shape:** they are scaled to fit the screen instead of being stretched.
 - **"Test alert now"** added to the tray menu.
 - **Logging:** the app writes `ParryTrainer.log` (starts, alerts, quits and any crash details).
@@ -63,6 +74,6 @@ Every file named in these lists must exist, or the app will not start.
   [Deadlock Wiki](https://deadlock.wiki/Shiv/Gallery).
 - Mr. Incredible images: Disney/Pixar, via the
   [Traumatized Mr. Incredible](https://knowyourmeme.com/memes/traumatized-mr-incredible) meme.
-- Original app: [apxsta](https://github.com/apxsta/ParryTrainer).
+- Original app, concept and code: [apxsta/ParryTrainer](https://github.com/apxsta/ParryTrainer) by apxsta.
 
 This is a fan project with no affiliation to Valve, Disney or Pixar.
